@@ -7,7 +7,6 @@ a3_cc_library(
     hdrs = [
         "alignof.h",
         "attribute.h",
-        "cpp.h",
         "export.h",
         "platform.h",
     ],
@@ -16,6 +15,7 @@ a3_cc_library(
 a3_cc_library(
     name = "cpp",
     hdrs = ["cpp.h"],
+    visibility = ["//visibility:public"],
 )
 
 a3_cc_library(
@@ -34,6 +34,7 @@ a3_cc_library(
     srcs = glob(["accept/*.c"]),
     hdrs = ["accept.h"],
     deps = [
+        ":cpp",
         ":platform",
         ":socket_types",
     ],
@@ -43,7 +44,7 @@ a3_cc_library(
     name = "aligned_alloc",
     srcs = glob(["aligned_alloc/*.c"]),
     hdrs = ["aligned_alloc.h"],
-    deps = [":platform"],
+    deps = [":cpp", ":platform"],
 )
 
 a3_cc_library(
@@ -69,21 +70,21 @@ a3_cc_library(
     name = "memmem",
     srcs = glob(["memmem/*.c"]),
     hdrs = ["memmem.h"],
-    deps = [":platform"],
+    deps = [":cpp", ":platform"],
 )
 
 a3_cc_library(
     name = "strerror",
     srcs = glob(["strerror/*.c"]),
     hdrs = ["strerror.h"],
-    deps = [":platform"],
+    deps = [":cpp", ":platform"],
 )
 
 a3_cc_library(
     name = "strncasecmp",
     srcs = glob(["strncasecmp/*.c"]),
     hdrs = ["strncasecmp.h"],
-    deps = [":platform"],
+    deps = [":cpp", ":platform"],
 )
 
 a3_cc_library(

@@ -120,24 +120,19 @@ a3_cc_library(
     deps = [
         ":container_of",
         ":macro",
-        "//a3/shim:platform",
+        "//a3/shim:cpp",
     ],
 )
 
 a3_cc_library(
     name = "sll",
     hdrs = ["sll.h"],
-    deps = [
-        ":container_of",
-        "//a3/shim:platform",
-    ],
+    deps = [":container_of"],
 )
 
 a3_cc_library(
     name = "rc",
-    hdrs = [
-        "rc.h",
-    ],
+    hdrs = ["rc.h"],
 )
 
 a3_cc_library(
@@ -148,6 +143,7 @@ a3_cc_library(
         ":macro",
         ":unwrap",
         "//a3/shim:aligned_alloc",
+        "//a3/shim:cpp",
         "//a3/shim:platform",
     ],
 )
