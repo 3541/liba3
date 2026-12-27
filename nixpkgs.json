@@ -1,6 +1,6 @@
 {
   "repo": "NixOS/nixpkgs",
   "branch": "nixpkgs-unstable",
-  "commit": "5845f98838c97f955775009bea141c8e442b692c",
-  "sha256": "sha256-9VCZAHS3oQT7vzDKhjNkBHUmtvBx/83xRaDsR0+qYyc="
+  "commit": "dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0",
+  "sha256": "1mk4kkd7856bfwzvy8b2hkx1mj02rffhi6vx7rh2al7navhpsdsz"
 }
